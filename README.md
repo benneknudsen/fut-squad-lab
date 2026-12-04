@@ -1,3 +1,13 @@
+> ### ⛔ Archived — unfinished, unmaintained
+>
+> I stopped playing EA SPORTS FC Ultimate Team and never finished this tool. The
+> solution panel with per-slot alternatives (#14) and the final docs pass (#15)
+> were never built, and every open issue is closed as won't-do. The repository is
+> archived and read-only.
+>
+> The code stays public under MIT, so anyone is free to fork it and finish it.
+> No support, no fixes, no further commits.
+
 # FUT Squad Lab
 
 A free, open-source Chrome extension that solves EA SPORTS FC 27 Ultimate Team
@@ -6,14 +16,12 @@ A free, open-source Chrome extension that solves EA SPORTS FC 27 Ultimate Team
 Everything runs locally in your browser. No backend, no account, no subscription,
 no telemetry.
 
-> **Status: alpha.** The engine is built and green — 51 test files, 1179 tests,
-> against real payload fixtures captured from the live FC27 web app. What is
-> **not** done yet is the solution panel with per-slot alternatives (issue #14)
-> and the last README/docs pass (issue #15). Live browser verification is done
-> by hand, against your own club.
->
-> Milestones M0–M6 are complete; M7 and M8 are not. See
-> [`docs/PLAN.md`](docs/PLAN.md) for the full plan and the current state.
+> **Status at archive: alpha.** The engine was built and green — 51 test files,
+> 1179 tests, against real payload fixtures captured from the live FC27 web app.
+> What was **never** built: the solution panel with per-slot alternatives (#14)
+> and the last README/docs pass (#15). Live browser verification was always done
+> by hand, against your own club. Milestones M0–M6 were complete; M7 and M8 never
+> were. See [`docs/PLAN.md`](docs/PLAN.md) for the plan and where it stopped.
 
 ---
 
